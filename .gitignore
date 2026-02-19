@@ -1,0 +1,4 @@
+measures_v2.csv
+*.csv
+__pycache__/
+.ipynb_checkpoints/
